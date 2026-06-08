@@ -1,0 +1,153 @@
+[
+    {
+        "nume":"Andreea",
+        "venitAnualBrut":12000000.09,
+        "proprietati": [
+            {
+                "suprafata":50000.4,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Binelui nr.49",
+                "tipCasa":"PISCINA"
+            },
+            {
+                "suprafata":20000.7,
+                "anFinalizare":"28/01/2009",
+                "adresa":"Drumul Laleleor nr.49",
+                "tipCasa":"VILA"
+            },
+            {
+                "suprafata":60000.4,
+                "anFinalizare":"28/01/2018",
+                "adresa":"Drumul Margelelor nr.49",
+                "tipCasa":"ETAJ"
+            },
+            {
+                "suprafata":50000.3,
+                "anFinalizare":"28/01/2013",
+                "adresa":"Drumul Surcelelor nr.49",
+                "tipCasa":"SUBURBIE"
+            }
+        ]
+    },
+    {
+        "nume":"Flavius",
+        "venitAnualBrut":18000000.09,
+        "proprietati": [
+            {
+                "suprafata":50000.4,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Binelui nr.49",
+                "tipCasa":"PISCINA"
+            },
+            {
+                "suprafata":20000.7,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Laleleor nr.49",
+                "tipCasa":"VILA"
+            },
+            {
+                "suprafata":60000.4,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Margelelor nr.49",
+                "tipCasa":"ETAJ"
+            },
+            {
+                "suprafata":50000.3,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Surcelelor nr.49",
+                "tipCasa":"SUBURBIE"
+            }
+        ]
+    },
+    {
+        "nume":"Teodor",
+        "venitAnualBrut":16000000.09,
+        "proprietati": [
+            {
+                "suprafata":50000.4,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Binelui nr.49",
+                "tipCasa":"PISCINA"
+            },
+            {
+                "suprafata":20000.7,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Laleleor nr.49",
+                "tipCasa":"VILA"
+            },
+            {
+                "suprafata":60000.4,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Margelelor nr.49",
+                "tipCasa":"ETAJ"
+            },
+            {
+                "suprafata":50000.3,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Surcelelor nr.49",
+                "tipCasa":"SUBURBIE"
+            }
+        ]
+    },
+    {
+        "nume":"Lavinia",
+        "venitAnualBrut":1000000.09,
+        "proprietati": [
+            {
+                "suprafata":50000.4,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Binelui nr.49",
+                "tipCasa":"PISCINA"
+            },
+            {
+                "suprafata":20000.7,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Laleleor nr.49",
+                "tipCasa":"VILA"
+            },
+            {
+                "suprafata":60000.4,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Margelelor nr.49",
+                "tipCasa":"ETAJ"
+            },
+            {
+                "suprafata":50000.3,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Surcelelor nr.49",
+                "tipCasa":"SUBURBIE"
+            }
+        ]
+    },
+    {
+        "nume":"Sofian",
+        "venitAnualBrut":13000000.09,
+        "proprietati": [
+            {
+                "suprafata":50000.4,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Binelui nr.49",
+                "tipCasa":"PISCINA"
+            },
+            {
+                "suprafata":20000.7,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Laleleor nr.49",
+                "tipCasa":"VILA"
+            },
+            {
+                "suprafata":60000.4,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Margelelor nr.49",
+                "tipCasa":"ETAJ"
+            },
+            {
+                "suprafata":50000.3,
+                "anFinalizare":"28/01/2008",
+                "adresa":"Drumul Surcelelor nr.49",
+                "tipCasa":"SUBURBIE"
+            }
+        ]
+    }
+
+]

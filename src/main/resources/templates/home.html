@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HOME</title>
+</head>
+<body>
+    <h1>Proprietatile actuale sunt cele din tabel.</h1>
+    <h2>Adauga Proprietate</h2>
+    <form th:action="@{/postProprietate}" th:object="${casa}" method="post">
+        <label>Id Pacient</label>
+        <input type="text" th:field="*{proprietarId}" placeholder="Id proprietar"/>
+        <label>Suprafata</label>
+        <input type="text" th:field="*{suprafata}" placeholder="Medic"/>
+        <label>Data</label>
+        <input type="text" th:field="*{anFinalizare}" placeholder="DD/MM/YYYY"/>
+        <label>Adresa</label>
+        <input type="text" th:field="*{adresa}" placeholder="24:60:60"/>
+        <label>Tip Casa</label>
+        <select th:field="*{tipCasa}">
+            <option th:value="'ETAJ'" th:text="ETAJ"></option>
+            <option th:value="'SUBURBIE'" th:text="SUBURBIE"></option>
+            <option th:value="'VILA'" th:text="ETAJ"></option>
+            <option th:value="'PISCINA'" th:text="SUBURBIE"></option>
+        </select>
+        <button type="submit">Adauga proprietate</button>
+    </form>
+    <table >
+        <tr>
+            <th>Id Proprietar</th>
+            <th>Nume Proprietar</th>
+            <th>Venit Anual Brut</th>
+            <th>Suprafata</th>
+            <th>An Finalizare</th>
+            <th>Adresa</th>
+            <th>Tip Casa</th>
+        </tr>
+
+        <th:block th:each="proprietar : ${proprietari}">
+
+            <tr th:each="proprietate : ${proprietar.proprietati}"
+                th:if="${proprietar.proprietati != null and !proprietar.proprietati.isEmpty()}">
+
+                <td th:text="${proprietar.id}"></td>
+                <td th:text="${proprietar.nume}"></td>
+                <td th:text="${proprietar.venitAnualBrut}"></td>
+                <td th:text="${proprietate.suprafata}"></td>
+
+                <td th:text="${#dates.format(proprietate.anFinalizare, 'dd/MM/yyyy')}"></td>
+                <td th:text="${proprietate.tipCasa}"></td>                <td>
+                <td>
+                    <a th:href="@{/deleteProprietate/{id}(id=${proprietate.id})}">
+                        Sterge proprietate
+                    </a>
+                </td>
+            </tr>
+
+        </th:block>
+    </table>
+</body>
+</html>
